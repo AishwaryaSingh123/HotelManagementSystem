@@ -1,0 +1,158 @@
+/* 
+   THE OBEROI LUXURY THEME
+   Base: Light Cream (#FAFAFA, #FCFBF7)
+   Accents: Deep Gold (#D4AF37), Charcoal (#222222)
+   Fonts: Playfair Display, sans-serif
+*/
+
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+    -fx-background-color: #FAFAFA;
+    /* Forces sharp LCD subpixel rendering */
+    -fx-font-smoothing-type: lcd;
+}
+
+/* Typography */
+.app-title {
+    -fx-font-family: "Playfair Display", serif;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #D4AF37;
+    -fx-padding: 0 0 5 0;
+}
+
+.app-tagline {
+    -fx-font-family: "Playfair Display", serif;
+    -fx-font-size: 14px;
+    -fx-text-fill: #555555;
+    -fx-font-style: italic;
+}
+
+.section-title {
+    -fx-font-family: "Playfair Display", serif;
+    -fx-font-size: 22px;
+    -fx-text-fill: #222222;
+    -fx-padding: 5 0 15 0;
+}
+
+/* Header */
+.app-header {
+    -fx-background-color: #222222;
+    -fx-border-color: #D4AF37;
+    -fx-border-width: 0 0 3 0;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 10, 0, 0, 3);
+}
+
+/* Tabs */
+.main-tabs .tab-header-area {
+    -fx-background-color: transparent;
+}
+.main-tabs .tab {
+    -fx-background-color: transparent;
+    -fx-font-size: 15px;
+    -fx-padding: 10 20;
+    -fx-text-fill: #666666;
+    -fx-border-color: transparent transparent transparent transparent;
+}
+.main-tabs .tab:selected {
+    -fx-background-color: #FCFBF7;
+    -fx-border-color: transparent transparent #D4AF37 transparent;
+    -fx-border-width: 0 0 3 0;
+    -fx-text-fill: #D4AF37;
+    -fx-font-weight: bold;
+}
+.main-tabs .tab-content-area {
+    -fx-background-color: #FCFBF7;
+    -fx-border-color: #E0DCCD;
+    -fx-border-width: 1 1 1 1;
+}
+
+/* Buttons */
+.button {
+    -fx-background-color: #E8E8E8;
+    -fx-text-fill: #333333;
+    -fx-font-weight: bold;
+    -fx-background-radius: 4;
+    -fx-padding: 8 16;
+    -fx-cursor: hand;
+}
+.button:hover {
+    -fx-background-color: #DDDDDD;
+}
+
+.btn-primary {
+    -fx-background-color: #D4AF37;
+    -fx-text-fill: #FFFFFF;
+}
+.btn-primary:hover {
+    -fx-background-color: #C19B2C;
+}
+
+.btn-danger {
+    -fx-background-color: #8B0000;
+    -fx-text-fill: #FFFFFF;
+}
+.btn-danger:hover {
+    -fx-background-color: #660000;
+}
+
+/* Tables */
+.table-view {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E0DCCD;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    /* Removed dropshadow to prevent blurry texture-caching on resize */
+    -fx-effect: null;
+}
+.table-view .column-header {
+    -fx-background-color: #F8F8F8;
+    -fx-padding: 10 5;
+    -fx-border-color: transparent transparent #D4AF37 transparent;
+    -fx-border-width: 0 0 2 0;
+}
+.table-view .column-header .label {
+    -fx-text-fill: #222222;
+    -fx-font-weight: bold;
+}
+.table-row-cell:odd {
+    -fx-background-color: #FAFAFA;
+}
+.table-row-cell:even {
+    -fx-background-color: #FFFFFF;
+}
+.table-row-cell:selected {
+    -fx-background-color: #F2EACC;
+    -fx-text-fill: #222222;
+}
+
+/* Cards (Dashboard) */
+.stat-card {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #D4AF37;
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 20;
+    -fx-effect: dropshadow(three-pass-box, rgba(212,175,55,0.2), 10, 0, 0, 3);
+}
+.stat-title {
+    -fx-font-family: "Playfair Display", serif;
+    -fx-font-size: 18px;
+    -fx-text-fill: #666666;
+}
+.stat-value {
+    -fx-font-family: "Playfair Display", serif;
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #D4AF37;
+}
+
+/* Login Window */
+.login-box {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #D4AF37;
+    -fx-border-width: 3;
+    -fx-padding: 40;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 20, 0, 0, 5);
+}
